@@ -16,6 +16,33 @@ Newest first. The daily plan loop adds one entry a day: what changed, what the s
 say, and the one step proposed. Discussion happens in the pinned standup, issue [#58](https://github.com/Karthik-Velu/global-index-valuation-agent/issues/58);
 replies there feed back into this file.
 
+### 2026-12-02 (Wed)
+- **Verified:** the Wed 2 Dec scheduled pipeline ([run 46779325479](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/46779325479),
+  incremental) finished green in 17 min (pipeline step 16 min). The Tier B save and the
+  readability gate both succeeded, no steps failed. Tagging: 105 securities, 1 unknown,
+  0 fetch errors, in 106 s. Ingest: 19 candidates, 9 securities, 310 Tier B metrics. The
+  first-Sunday flag is false.
+- **Owner replies:** none since the last standup (17:42 UTC on 30 Nov), so nothing to fold in.
+- **Signals:** data quality 71/100, 1,802 open issues (unchanged), of which
+  `shares_multiclass_unsummed` is 1,306 (unchanged). Recalibration: `forward_only`. Latest
+  backtest is still id 4 (25 Jul). No failed CI runs in the last 30 hours (4 runs; the
+  current Daily plan run was still in progress when the signals were gathered). The
+  scheduled Daily plan run of 1 Dec ([run 46616147266](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/46616147266))
+  succeeded, and the Weekly data refresh of 30 Nov ([run 46500050516](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/46500050516))
+  succeeded. There is no 1 Dec entry in this log: no plan PR for that day had merged by
+  the time the signals were gathered.
+- **Merged since the last entry:** none in the last 30 hours.
+- **Console proposals:** 152 declined, 7 parked, 3 actioned, 2 queued for build, 2 pending.
+  None decided in the last 30 hours.
+- **Plan changes:** none ticked; no new evidence for any listed item. The ⬜ follow-up under
+  P0.0 (read the 11 Nov `workflow_run` failure log) is still open, with no repeat failure
+  since.
+- **Proposed today:** P0.0 watchdog plus the Node 24 action upgrades, thirty-second day running
+  (see the standup).
+- **Waiting on owner:** same as 30 Nov: the outcome or review of the B1 build; the restore
+  drill and final confirmation before the first half of D04 runs; the 14 Oct owner actions
+  (a) to (g) in STATUS.md; the full Phase 0 list; D14a.
+
 ### 2026-11-30 (Mon)
 - **Verified:** the Mon 30 Nov scheduled pipeline ([run 46473840168](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/46473840168),
   incremental) finished green in 13 min. The Tier B save and the readability gate both
