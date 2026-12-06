@@ -87,11 +87,11 @@
       "country": "United States"
     },
     {
-      "ticker": "MSFT",
+      "ticker": "AAPL",
       "country": "United States"
     },
     {
-      "ticker": "AAPL",
+      "ticker": "MSFT",
       "country": "United States"
     },
     {
@@ -127,11 +127,11 @@
       "country": "United States"
     },
     {
-      "ticker": "V",
+      "ticker": "NFLX",
       "country": "United States"
     },
     {
-      "ticker": "NFLX",
+      "ticker": "V",
       "country": "United States"
     },
     {
@@ -279,10 +279,6 @@
       "country": "United States"
     },
     {
-      "ticker": "DIS",
-      "country": "United States"
-    },
-    {
       "ticker": "NOW",
       "country": "United States"
     },
@@ -295,7 +291,7 @@
       "country": "United States"
     },
     {
-      "ticker": "QCOM",
+      "ticker": "DIS",
       "country": "United States"
     },
     {
@@ -328,6 +324,10 @@
     },
     {
       "ticker": "TMO",
+      "country": "United States"
+    },
+    {
+      "ticker": "QCOM",
       "country": "United States"
     },
     {
@@ -395,7 +395,15 @@
       "country": "United States"
     },
     {
+      "ticker": "GLD",
+      "country": "United States"
+    },
+    {
       "ticker": "DE",
+      "country": "United States"
+    },
+    {
+      "ticker": "ADI",
       "country": "United States"
     },
     {
@@ -435,10 +443,6 @@
       "country": "United States"
     },
     {
-      "ticker": "SBUX",
-      "country": "United States"
-    },
-    {
       "ticker": "CRWD",
       "country": "United States"
     },
@@ -464,6 +468,10 @@
     },
     {
       "ticker": "MSTR",
+      "country": "United States"
+    },
+    {
+      "ticker": "SBUX",
       "country": "United States"
     },
     {
@@ -527,10 +535,6 @@
       "country": "United States"
     },
     {
-      "ticker": "GLD",
-      "country": "United States"
-    },
-    {
       "ticker": "WM",
       "country": "United States"
     },
@@ -583,10 +587,6 @@
       "country": "United States"
     },
     {
-      "ticker": "ADI",
-      "country": "United States"
-    },
-    {
       "ticker": "MMM",
       "country": "United States"
     },
@@ -608,10 +608,6 @@
     },
     {
       "ticker": "AON",
-      "country": "United States"
-    },
-    {
-      "ticker": "TDG",
       "country": "United States"
     },
     {
@@ -663,6 +659,10 @@
       "country": "United States"
     },
     {
+      "ticker": "TDG",
+      "country": "United States"
+    },
+    {
       "ticker": "GD",
       "country": "United States"
     },
@@ -675,7 +675,15 @@
       "country": "United States"
     },
     {
+      "ticker": "EMR",
+      "country": "United States"
+    },
+    {
       "ticker": "ECL",
+      "country": "United States"
+    },
+    {
+      "ticker": "JCI",
       "country": "United States"
     },
     {
@@ -683,15 +691,7 @@
       "country": "United States"
     },
     {
-      "ticker": "APD",
-      "country": "United States"
-    },
-    {
       "ticker": "RBLX",
-      "country": "United States"
-    },
-    {
-      "ticker": "BDX",
       "country": "United States"
     },
     {
@@ -704,6 +704,10 @@
     },
     {
       "ticker": "STX",
+      "country": "United States"
+    },
+    {
+      "ticker": "APD",
       "country": "United States"
     },
     {
@@ -748,10 +752,6 @@
     },
     {
       "ticker": "HLT",
-      "country": "United States"
-    },
-    {
-      "ticker": "EMR",
       "country": "United States"
     },
     {
@@ -839,6 +839,10 @@
       "country": "United States"
     },
     {
+      "ticker": "BDX",
+      "country": "United States"
+    },
+    {
       "ticker": "LNG",
       "country": "United States"
     },
@@ -855,15 +859,15 @@
       "country": "United States"
     },
     {
-      "ticker": "JCI",
-      "country": "United States"
-    },
-    {
       "ticker": "SPG",
       "country": "United States"
     },
     {
       "ticker": "OKE",
+      "country": "United States"
+    },
+    {
+      "ticker": "TEL",
       "country": "United States"
     },
     {
@@ -1015,10 +1019,6 @@
       "country": "United States"
     },
     {
-      "ticker": "TEL",
-      "country": "United States"
-    },
-    {
       "ticker": "KR",
       "country": "United States"
     },
@@ -1055,6 +1055,10 @@
       "country": "United States"
     },
     {
+      "ticker": "COR",
+      "country": "United States"
+    },
+    {
       "ticker": "NDAQ",
       "country": "United States"
     },
@@ -1068,10 +1072,6 @@
     },
     {
       "ticker": "CRWV",
-      "country": "United States"
-    },
-    {
-      "ticker": "KVUE",
       "country": "United States"
     },
     {
@@ -1104,10 +1104,6 @@
     },
     {
       "ticker": "CTSH",
-      "country": "United States"
-    },
-    {
-      "ticker": "COR",
       "country": "United States"
     },
     {
@@ -1151,10 +1147,6 @@
       "country": "United States"
     },
     {
-      "ticker": "FICO",
-      "country": "United States"
-    },
-    {
       "ticker": "HIG",
       "country": "United States"
     },
@@ -1164,6 +1156,10 @@
     },
     {
       "ticker": "EQT",
+      "country": "United States"
+    },
+    {
+      "ticker": "ROK",
       "country": "United States"
     },
     {
@@ -1287,15 +1283,15 @@
       "country": "United States"
     },
     {
-      "ticker": "ROK",
-      "country": "United States"
-    },
-    {
       "ticker": "MLM",
       "country": "United States"
     },
     {
       "ticker": "VTR",
+      "country": "United States"
+    },
+    {
+      "ticker": "FICO",
       "country": "United States"
     },
     {
@@ -1308,6 +1304,10 @@
     },
     {
       "ticker": "RJF",
+      "country": "United States"
+    },
+    {
+      "ticker": "ATO",
       "country": "United States"
     },
     {
@@ -1415,19 +1415,11 @@
       "country": "United States"
     },
     {
-      "ticker": "ATO",
-      "country": "United States"
-    },
-    {
       "ticker": "CBOE",
       "country": "United States"
     },
     {
       "ticker": "MTD",
-      "country": "United States"
-    },
-    {
-      "ticker": "HPQ",
       "country": "United States"
     },
     {
@@ -1528,6 +1520,14 @@
     },
     {
       "ticker": "LH",
+      "country": "United States"
+    },
+    {
+      "ticker": "GLDM",
+      "country": "United States"
+    },
+    {
+      "ticker": "HPQ",
       "country": "United States"
     },
     {
@@ -1719,10 +1719,6 @@
       "country": "United States"
     },
     {
-      "ticker": "PTC",
-      "country": "United States"
-    },
-    {
       "ticker": "WY",
       "country": "United States"
     },
@@ -1771,11 +1767,15 @@
       "country": "United States"
     },
     {
+      "ticker": "TSN",
+      "country": "United States"
+    },
+    {
       "ticker": "SSNC",
       "country": "United States"
     },
     {
-      "ticker": "TSN",
+      "ticker": "PTC",
       "country": "United States"
     },
     {
@@ -1915,6 +1915,10 @@
       "country": "United States"
     },
     {
+      "ticker": "FFIV",
+      "country": "United States"
+    },
+    {
       "ticker": "LNT",
       "country": "United States"
     },
@@ -1932,10 +1936,6 @@
     },
     {
       "ticker": "L",
-      "country": "United States"
-    },
-    {
-      "ticker": "FFIV",
       "country": "United States"
     },
     {
@@ -1987,15 +1987,15 @@
       "country": "United States"
     },
     {
+      "ticker": "J",
+      "country": "United States"
+    },
+    {
       "ticker": "BJ",
       "country": "United States"
     },
     {
       "ticker": "XPO",
-      "country": "United States"
-    },
-    {
-      "ticker": "J",
       "country": "United States"
     },
     {
@@ -2083,10 +2083,6 @@
       "country": "United States"
     },
     {
-      "ticker": "GLDM",
-      "country": "United States"
-    },
-    {
       "ticker": "BWXT",
       "country": "United States"
     },
@@ -2116,6 +2112,10 @@
     },
     {
       "ticker": "STLD",
+      "country": "United States"
+    },
+    {
+      "ticker": "WWD",
       "country": "United States"
     },
     {
@@ -2183,10 +2183,6 @@
       "country": "United States"
     },
     {
-      "ticker": "ACM",
-      "country": "United States"
-    },
-    {
       "ticker": "NLY",
       "country": "United States"
     },
@@ -2220,6 +2216,10 @@
     },
     {
       "ticker": "CCK",
+      "country": "United States"
+    },
+    {
+      "ticker": "MTSI",
       "country": "United States"
     },
     {
@@ -2280,6 +2280,10 @@
     },
     {
       "ticker": "OC",
+      "country": "United States"
+    },
+    {
+      "ticker": "ACM",
       "country": "United States"
     },
     {
@@ -2415,6 +2419,10 @@
       "country": "United States"
     },
     {
+      "ticker": "ARMK",
+      "country": "United States"
+    },
+    {
       "ticker": "HST",
       "country": "United States"
     },
@@ -2507,10 +2515,6 @@
       "country": "United States"
     },
     {
-      "ticker": "SWKS",
-      "country": "United States"
-    },
-    {
       "ticker": "OVV",
       "country": "United States"
     },
@@ -2524,10 +2528,6 @@
     },
     {
       "ticker": "CELH",
-      "country": "United States"
-    },
-    {
-      "ticker": "ROKU",
       "country": "United States"
     },
     {
@@ -2587,15 +2587,7 @@
       "country": "United States"
     },
     {
-      "ticker": "BRBR",
-      "country": "United States"
-    },
-    {
       "ticker": "AIT",
-      "country": "United States"
-    },
-    {
-      "ticker": "ARMK",
       "country": "United States"
     },
     {
@@ -2620,6 +2612,10 @@
     },
     {
       "ticker": "PLNT",
+      "country": "United States"
+    },
+    {
+      "ticker": "SWKS",
       "country": "United States"
     },
     {
@@ -2704,10 +2700,6 @@
     },
     {
       "ticker": "MLI",
-      "country": "United States"
-    },
-    {
-      "ticker": "HRL",
       "country": "United States"
     },
     {
@@ -2831,6 +2823,10 @@
       "country": "United States"
     },
     {
+      "ticker": "NFG",
+      "country": "United States"
+    },
+    {
       "ticker": "ALSN",
       "country": "United States"
     },
@@ -2867,6 +2863,10 @@
       "country": "United States"
     },
     {
+      "ticker": "TTEK",
+      "country": "United States"
+    },
+    {
       "ticker": "AGNC",
       "country": "United States"
     },
@@ -2888,10 +2888,6 @@
     },
     {
       "ticker": "AA",
-      "country": "United States"
-    },
-    {
-      "ticker": "TTEK",
       "country": "United States"
     },
     {
@@ -2923,7 +2919,15 @@
       "country": "United States"
     },
     {
+      "ticker": "HRL",
+      "country": "United States"
+    },
+    {
       "ticker": "CVLT",
+      "country": "United States"
+    },
+    {
+      "ticker": "UGI",
       "country": "United States"
     },
     {
@@ -2967,6 +2971,10 @@
       "country": "United States"
     },
     {
+      "ticker": "MOG-A",
+      "country": "United States"
+    },
+    {
       "ticker": "BWA",
       "country": "United States"
     },
@@ -2991,23 +2999,11 @@
       "country": "United States"
     },
     {
-      "ticker": "WWD",
-      "country": "United States"
-    },
-    {
       "ticker": "KNX",
       "country": "United States"
     },
     {
-      "ticker": "UGI",
-      "country": "United States"
-    },
-    {
       "ticker": "CHE",
-      "country": "United States"
-    },
-    {
-      "ticker": "NFG",
       "country": "United States"
     },
     {
@@ -3132,6 +3128,10 @@
     },
     {
       "ticker": "ARW",
+      "country": "United States"
+    },
+    {
+      "ticker": "BEN",
       "country": "United States"
     },
     {
@@ -3339,10 +3339,6 @@
       "country": "United States"
     },
     {
-      "ticker": "BEN",
-      "country": "United States"
-    },
-    {
       "ticker": "LPX",
       "country": "United States"
     },
@@ -3375,10 +3371,6 @@
       "country": "United States"
     },
     {
-      "ticker": "POST",
-      "country": "United States"
-    },
-    {
       "ticker": "UHAL",
       "country": "United States"
     },
@@ -3407,11 +3399,11 @@
       "country": "United States"
     },
     {
-      "ticker": "MTSI",
+      "ticker": "TRNO",
       "country": "United States"
     },
     {
-      "ticker": "TRNO",
+      "ticker": "AMTM",
       "country": "United States"
     },
     {
@@ -3424,6 +3416,10 @@
     },
     {
       "ticker": "H",
+      "country": "United States"
+    },
+    {
+      "ticker": "BRBR",
       "country": "United States"
     },
     {
@@ -3527,10 +3523,6 @@
       "country": "United States"
     },
     {
-      "ticker": "MOG-A",
-      "country": "United States"
-    },
-    {
       "ticker": "SWX",
       "country": "United States"
     },
@@ -3568,6 +3560,10 @@
     },
     {
       "ticker": "FCFS",
+      "country": "United States"
+    },
+    {
+      "ticker": "NJR",
       "country": "United States"
     },
     {
@@ -3611,6 +3607,10 @@
       "country": "United States"
     },
     {
+      "ticker": "BMNR",
+      "country": "United States"
+    },
+    {
       "ticker": "ADC",
       "country": "United States"
     },
@@ -3636,10 +3636,6 @@
     },
     {
       "ticker": "ARKB",
-      "country": "United States"
-    },
-    {
-      "ticker": "AMTM",
       "country": "United States"
     },
     {
@@ -3727,11 +3723,11 @@
       "country": "United States"
     },
     {
-      "ticker": "NJR",
+      "ticker": "LIF",
       "country": "United States"
     },
     {
-      "ticker": "LIF",
+      "ticker": "POST",
       "country": "United States"
     },
     {
@@ -3851,10 +3847,6 @@
       "country": "United States"
     },
     {
-      "ticker": "WMG",
-      "country": "United States"
-    },
-    {
       "ticker": "LAZ",
       "country": "United States"
     },
@@ -3887,6 +3879,10 @@
       "country": "United States"
     },
     {
+      "ticker": "PLXS",
+      "country": "United States"
+    },
+    {
       "ticker": "POR",
       "country": "United States"
     },
@@ -3896,6 +3892,10 @@
     },
     {
       "ticker": "SR",
+      "country": "United States"
+    },
+    {
+      "ticker": "ARWR",
       "country": "United States"
     },
     {
@@ -3927,11 +3927,15 @@
       "country": "United States"
     },
     {
+      "ticker": "AUB",
+      "country": "United States"
+    },
+    {
       "ticker": "VVV",
       "country": "United States"
     },
     {
-      "ticker": "AUB",
+      "ticker": "ROAD",
       "country": "United States"
     },
     {
@@ -3944,10 +3948,6 @@
     },
     {
       "ticker": "FTDR",
-      "country": "United States"
-    },
-    {
-      "ticker": "ACA",
       "country": "United States"
     },
     {
@@ -3968,10 +3968,6 @@
     },
     {
       "ticker": "AROC",
-      "country": "United States"
-    },
-    {
-      "ticker": "ITGR",
       "country": "United States"
     },
     {
@@ -4035,6 +4031,14 @@
       "country": "United States"
     },
     {
+      "ticker": "MWA",
+      "country": "United States"
+    },
+    {
+      "ticker": "WMG",
+      "country": "United States"
+    },
+    {
       "ticker": "RDNT",
       "country": "United States"
     },
@@ -4071,7 +4075,11 @@
       "country": "United States"
     },
     {
-      "ticker": "BKH",
+      "ticker": "ESE",
+      "country": "United States"
+    },
+    {
+      "ticker": "HZN",
       "country": "United States"
     },
     {
@@ -4119,10 +4127,6 @@
       "country": "United States"
     },
     {
-      "ticker": "MWA",
-      "country": "United States"
-    },
-    {
       "ticker": "SFBS",
       "country": "United States"
     },
@@ -4139,7 +4143,7 @@
       "country": "United States"
     },
     {
-      "ticker": "GBDC",
+      "ticker": "SNEX",
       "country": "United States"
     },
     {
@@ -4167,11 +4171,11 @@
       "country": "United States"
     },
     {
-      "ticker": "BOOT",
+      "ticker": "CBT",
       "country": "United States"
     },
     {
-      "ticker": "CBZ",
+      "ticker": "BOOT",
       "country": "United States"
     },
     {
@@ -4180,10 +4184,6 @@
     },
     {
       "ticker": "CRC",
-      "country": "United States"
-    },
-    {
-      "ticker": "MMS",
       "country": "United States"
     },
     {
@@ -4267,7 +4267,15 @@
       "country": "United States"
     },
     {
+      "ticker": "GBDC",
+      "country": "United States"
+    },
+    {
       "ticker": "CNX",
+      "country": "United States"
+    },
+    {
+      "ticker": "MMS",
       "country": "United States"
     },
     {
@@ -4275,7 +4283,7 @@
       "country": "United States"
     },
     {
-      "ticker": "TCBI",
+      "ticker": "TXCP",
       "country": "United States"
     },
     {
@@ -4335,10 +4343,6 @@
       "country": "United States"
     },
     {
-      "ticker": "ESE",
-      "country": "United States"
-    },
-    {
       "ticker": "PVH",
       "country": "United States"
     },
@@ -4367,15 +4371,7 @@
       "country": "United States"
     },
     {
-      "ticker": "PLXS",
-      "country": "United States"
-    },
-    {
       "ticker": "MDU",
-      "country": "United States"
-    },
-    {
-      "ticker": "ROAD",
       "country": "United States"
     },
     {
@@ -4535,15 +4531,15 @@
       "country": "United States"
     },
     {
-      "ticker": "NWE",
-      "country": "United States"
-    },
-    {
       "ticker": "OTTR",
       "country": "United States"
     },
     {
       "ticker": "HAE",
+      "country": "United States"
+    },
+    {
+      "ticker": "HP",
       "country": "United States"
     },
     {
@@ -4595,10 +4591,6 @@
       "country": "United States"
     },
     {
-      "ticker": "GFF",
-      "country": "United States"
-    },
-    {
       "ticker": "SIG",
       "country": "United States"
     },
@@ -4619,11 +4611,19 @@
       "country": "United States"
     },
     {
+      "ticker": "GFF",
+      "country": "United States"
+    },
+    {
       "ticker": "FUL",
       "country": "United States"
     },
     {
       "ticker": "CATY",
+      "country": "United States"
+    },
+    {
+      "ticker": "SANM",
       "country": "United States"
     },
     {
@@ -4667,10 +4667,6 @@
       "country": "United States"
     },
     {
-      "ticker": "DLB",
-      "country": "United States"
-    },
-    {
       "ticker": "AX",
       "country": "United States"
     },
@@ -4696,6 +4692,10 @@
     },
     {
       "ticker": "VKTX",
+      "country": "United States"
+    },
+    {
+      "ticker": "POWL",
       "country": "United States"
     },
     {
@@ -4763,6 +4763,10 @@
       "country": "United States"
     },
     {
+      "ticker": "IESC",
+      "country": "United States"
+    },
+    {
       "ticker": "MGRC",
       "country": "United States"
     },
@@ -4780,10 +4784,6 @@
     },
     {
       "ticker": "ETHE",
-      "country": "United States"
-    },
-    {
-      "ticker": "SNEX",
       "country": "United States"
     },
     {
@@ -4843,6 +4843,10 @@
       "country": "United States"
     },
     {
+      "ticker": "DLB",
+      "country": "United States"
+    },
+    {
       "ticker": "BFH",
       "country": "United States"
     },
@@ -4868,10 +4872,6 @@
     },
     {
       "ticker": "LCID",
-      "country": "United States"
-    },
-    {
-      "ticker": "ASH",
       "country": "United States"
     },
     {
@@ -4915,6 +4915,10 @@
       "country": "United States"
     },
     {
+      "ticker": "TWST",
+      "country": "United States"
+    },
+    {
       "ticker": "CRVL",
       "country": "United States"
     },
@@ -4924,6 +4928,10 @@
     },
     {
       "ticker": "OPLN",
+      "country": "United States"
+    },
+    {
+      "ticker": "ASH",
       "country": "United States"
     },
     {
@@ -4963,10 +4971,6 @@
       "country": "United States"
     },
     {
-      "ticker": "HP",
-      "country": "United States"
-    },
-    {
       "ticker": "YOU",
       "country": "United States"
     },
@@ -4979,7 +4983,15 @@
       "country": "United States"
     },
     {
+      "ticker": "SMG",
+      "country": "United States"
+    },
+    {
       "ticker": "CVBF",
+      "country": "United States"
+    },
+    {
+      "ticker": "KLIC",
       "country": "United States"
     },
     {
@@ -5075,15 +5087,15 @@
       "country": "United States"
     },
     {
+      "ticker": "WAFD",
+      "country": "United States"
+    },
+    {
       "ticker": "AKR",
       "country": "United States"
     },
     {
       "ticker": "DEI",
-      "country": "United States"
-    },
-    {
-      "ticker": "SMG",
       "country": "United States"
     },
     {
@@ -5112,10 +5124,6 @@
     },
     {
       "ticker": "MYRG",
-      "country": "United States"
-    },
-    {
-      "ticker": "LXP",
       "country": "United States"
     },
     {
@@ -5151,10 +5159,6 @@
       "country": "United States"
     },
     {
-      "ticker": "TWST",
-      "country": "United States"
-    },
-    {
       "ticker": "POWI",
       "country": "United States"
     },
@@ -5180,10 +5184,6 @@
     },
     {
       "ticker": "MIRM",
-      "country": "United States"
-    },
-    {
-      "ticker": "SANM",
       "country": "United States"
     },
     {
@@ -5219,11 +5219,11 @@
       "country": "United States"
     },
     {
-      "ticker": "WAFD",
+      "ticker": "CHEF",
       "country": "United States"
     },
     {
-      "ticker": "CHEF",
+      "ticker": "SYM",
       "country": "United States"
     },
     {
@@ -5280,10 +5280,6 @@
     },
     {
       "ticker": "CURB",
-      "country": "United States"
-    },
-    {
-      "ticker": "ENR",
       "country": "United States"
     },
     {
@@ -5391,15 +5387,15 @@
       "country": "United States"
     },
     {
-      "ticker": "JJSF",
-      "country": "United States"
-    },
-    {
       "ticker": "TPC",
       "country": "United States"
     },
     {
       "ticker": "ADUS",
+      "country": "United States"
+    },
+    {
+      "ticker": "CLSK",
       "country": "United States"
     },
     {
@@ -5511,7 +5507,7 @@
       "country": "United States"
     },
     {
-      "ticker": "CLSK",
+      "ticker": "JJSF",
       "country": "United States"
     },
     {
@@ -5567,7 +5563,7 @@
       "country": "United States"
     },
     {
-      "ticker": "DBRHP",
+      "ticker": "DBRIP",
       "country": "United States"
     },
     {
@@ -5635,7 +5631,7 @@
       "country": "United States"
     },
     {
-      "ticker": "INDV",
+      "ticker": "SUPN",
       "country": "United States"
     },
     {
@@ -5695,6 +5691,10 @@
       "country": "United States"
     },
     {
+      "ticker": "CASH",
+      "country": "United States"
+    },
+    {
       "ticker": "MCY",
       "country": "United States"
     },
@@ -5712,10 +5712,6 @@
     },
     {
       "ticker": "MSGE",
-      "country": "United States"
-    },
-    {
-      "ticker": "KLIC",
       "country": "United States"
     },
     {
@@ -5823,23 +5819,11 @@
       "country": "United States"
     },
     {
-      "ticker": "CASH",
-      "country": "United States"
-    },
-    {
-      "ticker": "SUPN",
-      "country": "United States"
-    },
-    {
       "ticker": "HMN",
       "country": "United States"
     },
     {
       "ticker": "HCI",
-      "country": "United States"
-    },
-    {
-      "ticker": "SPB",
       "country": "United States"
     },
     {
@@ -5876,6 +5860,14 @@
     },
     {
       "ticker": "NTCT",
+      "country": "United States"
+    },
+    {
+      "ticker": "ENR",
+      "country": "United States"
+    },
+    {
+      "ticker": "SPB",
       "country": "United States"
     },
     {
@@ -5996,6 +5988,10 @@
     },
     {
       "ticker": "SAM",
+      "country": "United States"
+    },
+    {
+      "ticker": "UTI",
       "country": "United States"
     },
     {
@@ -6139,10 +6135,6 @@
       "country": "United States"
     },
     {
-      "ticker": "EPC",
-      "country": "United States"
-    },
-    {
       "ticker": "STBA",
       "country": "United States"
     },
@@ -6223,14 +6215,6 @@
       "country": "United States"
     },
     {
-      "ticker": "POWL",
-      "country": "United States"
-    },
-    {
-      "ticker": "ARWR",
-      "country": "United States"
-    },
-    {
       "ticker": "HLMN",
       "country": "United States"
     },
@@ -6239,23 +6223,15 @@
       "country": "United States"
     },
     {
+      "ticker": "DGII",
+      "country": "United States"
+    },
+    {
       "ticker": "ADPT",
       "country": "United States"
     },
     {
-      "ticker": "ELME",
-      "country": "United States"
-    },
-    {
-      "ticker": "SPH",
-      "country": "United States"
-    },
-    {
       "ticker": "GRND",
-      "country": "United States"
-    },
-    {
-      "ticker": "IESC",
       "country": "United States"
     },
     {
@@ -6271,11 +6247,19 @@
       "country": "United States"
     },
     {
+      "ticker": "SPH",
+      "country": "United States"
+    },
+    {
       "ticker": "ESRT",
       "country": "United States"
     },
     {
       "ticker": "FLYW",
+      "country": "United States"
+    },
+    {
+      "ticker": "ADNT",
       "country": "United States"
     },
     {
@@ -6379,10 +6363,6 @@
       "country": "United States"
     },
     {
-      "ticker": "ARI",
-      "country": "United States"
-    },
-    {
       "ticker": "ASAN",
       "country": "United States"
     },
@@ -6475,10 +6455,6 @@
       "country": "United States"
     },
     {
-      "ticker": "UTI",
-      "country": "United States"
-    },
-    {
       "ticker": "ROG",
       "country": "United States"
     },
@@ -6487,11 +6463,11 @@
       "country": "United States"
     },
     {
-      "ticker": "DBC",
+      "ticker": "BLBD",
       "country": "United States"
     },
     {
-      "ticker": "OCSL",
+      "ticker": "DBC",
       "country": "United States"
     },
     {
@@ -6595,6 +6571,10 @@
       "country": "United States"
     },
     {
+      "ticker": "EPC",
+      "country": "United States"
+    },
+    {
       "ticker": "XHR",
       "country": "United States"
     },
@@ -6655,10 +6635,6 @@
       "country": "United States"
     },
     {
-      "ticker": "VSTS",
-      "country": "United States"
-    },
-    {
       "ticker": "GOGO",
       "country": "United States"
     },
@@ -6668,14 +6644,6 @@
     },
     {
       "ticker": "OI",
-      "country": "United States"
-    },
-    {
-      "ticker": "BLBD",
-      "country": "United States"
-    },
-    {
-      "ticker": "RAMP",
       "country": "United States"
     },
     {
@@ -6707,6 +6675,10 @@
       "country": "United States"
     },
     {
+      "ticker": "IMKTA",
+      "country": "United States"
+    },
+    {
       "ticker": "CALY",
       "country": "United States"
     },
@@ -6720,6 +6692,10 @@
     },
     {
       "ticker": "HLIO",
+      "country": "United States"
+    },
+    {
+      "ticker": "SBH",
       "country": "United States"
     },
     {
@@ -6791,10 +6767,6 @@
       "country": "United States"
     },
     {
-      "ticker": "ADNT",
-      "country": "United States"
-    },
-    {
       "ticker": "SPRY",
       "country": "United States"
     },
@@ -6823,11 +6795,11 @@
       "country": "United States"
     },
     {
-      "ticker": "PFLT",
+      "ticker": "NG",
       "country": "United States"
     },
     {
-      "ticker": "NG",
+      "ticker": "OCSL",
       "country": "United States"
     },
     {
@@ -6907,7 +6879,11 @@
       "country": "United States"
     },
     {
-      "ticker": "DGII",
+      "ticker": "EZPW",
+      "country": "United States"
+    },
+    {
+      "ticker": "VSTS",
       "country": "United States"
     },
     {
@@ -6924,10 +6900,6 @@
     },
     {
       "ticker": "NXTT",
-      "country": "United States"
-    },
-    {
-      "ticker": "AZTA",
       "country": "United States"
     },
     {
@@ -6968,10 +6940,6 @@
     },
     {
       "ticker": "IE",
-      "country": "United States"
-    },
-    {
-      "ticker": "SYM",
       "country": "United States"
     },
     {
@@ -7075,10 +7043,6 @@
       "country": "United States"
     },
     {
-      "ticker": "IMKTA",
-      "country": "United States"
-    },
-    {
       "ticker": "AAMI",
       "country": "United States"
     },
@@ -7095,6 +7059,10 @@
       "country": "United States"
     },
     {
+      "ticker": "PFLT",
+      "country": "United States"
+    },
+    {
       "ticker": "COLL",
       "country": "United States"
     },
@@ -7107,19 +7075,11 @@
       "country": "United States"
     },
     {
-      "ticker": "UTZ",
-      "country": "United States"
-    },
-    {
       "ticker": "CTRI",
       "country": "United States"
     },
     {
       "ticker": "CRMD",
-      "country": "United States"
-    },
-    {
-      "ticker": "SBH",
       "country": "United States"
     },
     {
@@ -7199,6 +7159,10 @@
       "country": "United States"
     },
     {
+      "ticker": "SONO",
+      "country": "United States"
+    },
+    {
       "ticker": "COHU",
       "country": "United States"
     },
@@ -7220,6 +7184,10 @@
     },
     {
       "ticker": "NTLA",
+      "country": "United States"
+    },
+    {
+      "ticker": "AZTA",
       "country": "United States"
     },
     {
@@ -7319,10 +7287,6 @@
       "country": "United States"
     },
     {
-      "ticker": "SONO",
-      "country": "United States"
-    },
-    {
       "ticker": "LFST",
       "country": "United States"
     },
@@ -7379,6 +7343,10 @@
       "country": "United States"
     },
     {
+      "ticker": "CFFN",
+      "country": "United States"
+    },
+    {
       "ticker": "TRIN",
       "country": "United States"
     },
@@ -7392,6 +7360,10 @@
     },
     {
       "ticker": "SNDX",
+      "country": "United States"
+    },
+    {
+      "ticker": "BV",
       "country": "United States"
     },
     {
@@ -7427,6 +7399,10 @@
       "country": "United States"
     },
     {
+      "ticker": "NNE",
+      "country": "United States"
+    },
+    {
       "ticker": "BCSF",
       "country": "United States"
     },
@@ -7444,10 +7420,6 @@
     },
     {
       "ticker": "DHC",
-      "country": "United States"
-    },
-    {
-      "ticker": "BV",
       "country": "United States"
     },
     {
@@ -7480,10 +7452,6 @@
     },
     {
       "ticker": "OSBC",
-      "country": "United States"
-    },
-    {
-      "ticker": "PCRX",
       "country": "United States"
     },
     {
@@ -7531,10 +7499,6 @@
       "country": "United States"
     },
     {
-      "ticker": "LQDT",
-      "country": "United States"
-    },
-    {
       "ticker": "FWRG",
       "country": "United States"
     },
@@ -7563,15 +7527,15 @@
       "country": "United States"
     },
     {
+      "ticker": "LQDT",
+      "country": "United States"
+    },
+    {
       "ticker": "MMI",
       "country": "United States"
     },
     {
       "ticker": "SXC",
-      "country": "United States"
-    },
-    {
-      "ticker": "CFFN",
       "country": "United States"
     },
     {
@@ -7592,6 +7556,10 @@
     },
     {
       "ticker": "AMTB",
+      "country": "United States"
+    },
+    {
+      "ticker": "MATW",
       "country": "United States"
     },
     {
@@ -7636,10 +7604,6 @@
     },
     {
       "ticker": "JBSS",
-      "country": "United States"
-    },
-    {
-      "ticker": "NNE",
       "country": "United States"
     },
     {
@@ -7715,6 +7679,10 @@
       "country": "United States"
     },
     {
+      "ticker": "TFSL",
+      "country": "United States"
+    },
+    {
       "ticker": "OPY",
       "country": "United States"
     },
@@ -7728,10 +7696,6 @@
     },
     {
       "ticker": "WMK",
-      "country": "United States"
-    },
-    {
-      "ticker": "EZPW",
       "country": "United States"
     },
     {
@@ -7807,10 +7771,6 @@
       "country": "United States"
     },
     {
-      "ticker": "MATW",
-      "country": "United States"
-    },
-    {
       "ticker": "GOOD",
       "country": "United States"
     },
@@ -7839,10 +7799,6 @@
       "country": "United States"
     },
     {
-      "ticker": "MAGN",
-      "country": "United States"
-    },
-    {
       "ticker": "BRSP",
       "country": "United States"
     },
@@ -7852,10 +7808,6 @@
     },
     {
       "ticker": "ZYME",
-      "country": "United States"
-    },
-    {
-      "ticker": "TFSL",
       "country": "United States"
     },
     {
@@ -7971,6 +7923,10 @@
       "country": "United States"
     },
     {
+      "ticker": "FLNC",
+      "country": "United States"
+    },
+    {
       "ticker": "MPB",
       "country": "United States"
     },
@@ -8063,10 +8019,6 @@
       "country": "United States"
     },
     {
-      "ticker": "GLAD",
-      "country": "United States"
-    },
-    {
       "ticker": "ODC",
       "country": "United States"
     },
@@ -8139,10 +8091,6 @@
       "country": "United States"
     },
     {
-      "ticker": "IIIV",
-      "country": "United States"
-    },
-    {
       "ticker": "CDRE",
       "country": "United States"
     },
@@ -8188,6 +8136,10 @@
     },
     {
       "ticker": "MCBS",
+      "country": "United States"
+    },
+    {
+      "ticker": "CMP",
       "country": "United States"
     },
     {
@@ -8311,10 +8263,6 @@
       "country": "United States"
     },
     {
-      "ticker": "WEAV",
-      "country": "United States"
-    },
-    {
       "ticker": "INN",
       "country": "United States"
     },
@@ -8352,6 +8300,10 @@
     },
     {
       "ticker": "MLAB",
+      "country": "United States"
+    },
+    {
+      "ticker": "HZO",
       "country": "United States"
     },
     {
@@ -8404,6 +8356,10 @@
     },
     {
       "ticker": "FCBC",
+      "country": "United States"
+    },
+    {
+      "ticker": "IIIV",
       "country": "United States"
     },
     {
@@ -8527,7 +8483,15 @@
       "country": "United States"
     },
     {
+      "ticker": "MAGN",
+      "country": "United States"
+    },
+    {
       "ticker": "APEI",
+      "country": "United States"
+    },
+    {
+      "ticker": "GLAD",
       "country": "United States"
     },
     {
@@ -8631,11 +8595,11 @@
       "country": "United States"
     },
     {
-      "ticker": "CEPF",
+      "ticker": "KRUS",
       "country": "United States"
     },
     {
-      "ticker": "HZO",
+      "ticker": "CEPF",
       "country": "United States"
     },
     {
@@ -8735,10 +8699,6 @@
       "country": "United States"
     },
     {
-      "ticker": "PNNT",
-      "country": "United States"
-    },
-    {
       "ticker": "CGEM",
       "country": "United States"
     },
@@ -8759,6 +8719,10 @@
       "country": "United States"
     },
     {
+      "ticker": "FOR",
+      "country": "United States"
+    },
+    {
       "ticker": "XRN",
       "country": "United States"
     },
@@ -8776,10 +8740,6 @@
     },
     {
       "ticker": "KRNY",
-      "country": "United States"
-    },
-    {
-      "ticker": "KRUS",
       "country": "United States"
     },
     {
@@ -8851,11 +8811,11 @@
       "country": "United States"
     },
     {
-      "ticker": "MGPI",
+      "ticker": "CASK",
       "country": "United States"
     },
     {
-      "ticker": "CCXI",
+      "ticker": "AGLT",
       "country": "United States"
     },
     {
@@ -8923,10 +8883,6 @@
       "country": "United States"
     },
     {
-      "ticker": "BWMN",
-      "country": "United States"
-    },
-    {
       "ticker": "BYRN",
       "country": "United States"
     },
@@ -8936,10 +8892,6 @@
     },
     {
       "ticker": "MTW",
-      "country": "United States"
-    },
-    {
-      "ticker": "FOR",
       "country": "United States"
     },
     {
@@ -9032,6 +8984,10 @@
     },
     {
       "ticker": "SVV",
+      "country": "United States"
+    },
+    {
+      "ticker": "VREX",
       "country": "United States"
     },
     {
@@ -9179,6 +9135,10 @@
       "country": "United States"
     },
     {
+      "ticker": "PNNT",
+      "country": "United States"
+    },
+    {
       "ticker": "SEPN",
       "country": "United States"
     },
@@ -9231,7 +9191,7 @@
       "country": "United States"
     },
     {
-      "ticker": "DGICA",
+      "ticker": "DGICB",
       "country": "United States"
     },
     {
@@ -9267,10 +9227,6 @@
       "country": "United States"
     },
     {
-      "ticker": "FC",
-      "country": "United States"
-    },
-    {
       "ticker": "BMRC",
       "country": "United States"
     },
@@ -9284,10 +9240,6 @@
     },
     {
       "ticker": "RICK",
-      "country": "United States"
-    },
-    {
-      "ticker": "CLFD",
       "country": "United States"
     },
     {
@@ -9351,15 +9303,7 @@
       "country": "United States"
     },
     {
-      "ticker": "CRNC",
-      "country": "United States"
-    },
-    {
       "ticker": "OPEN",
-      "country": "United States"
-    },
-    {
-      "ticker": "VREX",
       "country": "United States"
     },
     {
@@ -9451,10 +9395,6 @@
       "country": "United States"
     },
     {
-      "ticker": "LXFR",
-      "country": "United States"
-    },
-    {
       "ticker": "FPH",
       "country": "United States"
     },
@@ -9479,6 +9419,10 @@
       "country": "United States"
     },
     {
+      "ticker": "CLFD",
+      "country": "United States"
+    },
+    {
       "ticker": "ABAT",
       "country": "United States"
     },
@@ -9496,10 +9440,6 @@
     },
     {
       "ticker": "RDAG",
-      "country": "United States"
-    },
-    {
-      "ticker": "CMP",
       "country": "United States"
     },
     {
@@ -9595,15 +9535,11 @@
       "country": "United States"
     },
     {
-      "ticker": "NATH",
+      "ticker": "CRNC",
       "country": "United States"
     },
     {
       "ticker": "HGTY",
-      "country": "United States"
-    },
-    {
-      "ticker": "FLNC",
       "country": "United States"
     },
     {
@@ -9692,10 +9628,6 @@
     },
     {
       "ticker": "PKE",
-      "country": "United States"
-    },
-    {
-      "ticker": "BNAI",
       "country": "United States"
     },
     {
@@ -9895,6 +9827,10 @@
       "country": "United States"
     },
     {
+      "ticker": "FUBO",
+      "country": "United States"
+    },
+    {
       "ticker": "ABEO",
       "country": "United States"
     },
@@ -10035,10 +9971,6 @@
       "country": "United States"
     },
     {
-      "ticker": "RMR",
-      "country": "United States"
-    },
-    {
       "ticker": "OOMA",
       "country": "United States"
     },
@@ -10067,6 +9999,10 @@
       "country": "United States"
     },
     {
+      "ticker": "ALCO",
+      "country": "United States"
+    },
+    {
       "ticker": "DBVT",
       "country": "United States"
     },
@@ -10080,6 +10016,70 @@
     },
     {
       "ticker": "EAF",
+      "country": "United States"
+    },
+    {
+      "ticker": "KOPN",
+      "country": "United States"
+    },
+    {
+      "ticker": "DNUT",
+      "country": "United States"
+    },
+    {
+      "ticker": "RMR",
+      "country": "United States"
+    },
+    {
+      "ticker": "DFDV",
+      "country": "United States"
+    },
+    {
+      "ticker": "LEGH",
+      "country": "United States"
+    },
+    {
+      "ticker": "SOUL",
+      "country": "United States"
+    },
+    {
+      "ticker": "PLBC",
+      "country": "United States"
+    },
+    {
+      "ticker": "POLE",
+      "country": "United States"
+    },
+    {
+      "ticker": "WSBF",
+      "country": "United States"
+    },
+    {
+      "ticker": "TMS",
+      "country": "United States"
+    },
+    {
+      "ticker": "PMTR",
+      "country": "United States"
+    },
+    {
+      "ticker": "LMNR",
+      "country": "United States"
+    },
+    {
+      "ticker": "CADL",
+      "country": "United States"
+    },
+    {
+      "ticker": "AVNW",
+      "country": "United States"
+    },
+    {
+      "ticker": "ANNX",
+      "country": "United States"
+    },
+    {
+      "ticker": "RNGR",
       "country": "United States"
     }
   ],
@@ -10941,6 +10941,10 @@
       "country": "China"
     },
     {
+      "ticker": "EJH",
+      "country": "China"
+    },
+    {
       "ticker": "SDA",
       "country": "China"
     },
@@ -11005,19 +11009,11 @@
       "country": "China"
     },
     {
-      "ticker": "EJH",
-      "country": "China"
-    },
-    {
       "ticker": "DXF",
       "country": "China"
     },
     {
       "ticker": "EZGO",
-      "country": "China"
-    },
-    {
-      "ticker": "CPOP",
       "country": "China"
     },
     {
@@ -11086,10 +11082,6 @@
     },
     {
       "ticker": "PSFE",
-      "country": "United Kingdom"
-    },
-    {
-      "ticker": "NVGS",
       "country": "United Kingdom"
     },
     {
@@ -11185,10 +11177,6 @@
       "country": "United Kingdom"
     },
     {
-      "ticker": "ENGS",
-      "country": "United Kingdom"
-    },
-    {
       "ticker": "DOX",
       "country": "United Kingdom"
     },
@@ -11245,7 +11233,7 @@
       "country": "Hong Kong"
     },
     {
-      "ticker": "GCDT",
+      "ticker": "GCDTF",
       "country": "Hong Kong"
     },
     {
@@ -11318,6 +11306,10 @@
     },
     {
       "ticker": "GDTC",
+      "country": "Singapore"
+    },
+    {
+      "ticker": "HAFN",
       "country": "Singapore"
     },
     {
@@ -11561,54 +11553,6 @@
       "country": "France"
     },
     {
-      "ticker": "LAES",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "MOLN",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "AMUB",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "ADXN",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "SRAD",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "OCS",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "ACIU",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "SOPH",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "VRXA",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "SNNRF",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "LAR",
-      "country": "Switzerland"
-    },
-    {
-      "ticker": "ONON",
-      "country": "Switzerland"
-    },
-    {
       "ticker": "TRVG",
       "country": "Germany"
     },
@@ -11633,6 +11577,10 @@
       "country": "Japan"
     },
     {
+      "ticker": "LRE",
+      "country": "Japan"
+    },
+    {
       "ticker": "LGPS",
       "country": "Japan"
     },
@@ -11642,10 +11590,6 @@
     },
     {
       "ticker": "PAYP",
-      "country": "Japan"
-    },
-    {
-      "ticker": "LRE",
       "country": "Japan"
     },
     {
@@ -11698,6 +11642,10 @@
     },
     {
       "ticker": "IONR",
+      "country": "Australia"
+    },
+    {
+      "ticker": "BRAI",
       "country": "Australia"
     },
     {
@@ -11801,6 +11749,50 @@
       "country": "Sweden"
     },
     {
+      "ticker": "MOLN",
+      "country": "Switzerland"
+    },
+    {
+      "ticker": "AMUB",
+      "country": "Switzerland"
+    },
+    {
+      "ticker": "ADXN",
+      "country": "Switzerland"
+    },
+    {
+      "ticker": "SRAD",
+      "country": "Switzerland"
+    },
+    {
+      "ticker": "OCS",
+      "country": "Switzerland"
+    },
+    {
+      "ticker": "ACIU",
+      "country": "Switzerland"
+    },
+    {
+      "ticker": "SOPH",
+      "country": "Switzerland"
+    },
+    {
+      "ticker": "VRXA",
+      "country": "Switzerland"
+    },
+    {
+      "ticker": "SNNRF",
+      "country": "Switzerland"
+    },
+    {
+      "ticker": "LAR",
+      "country": "Switzerland"
+    },
+    {
+      "ticker": "ONON",
+      "country": "Switzerland"
+    },
+    {
       "ticker": "SCZM",
       "country": "Mexico"
     },
@@ -11825,10 +11817,6 @@
       "country": "Mexico"
     },
     {
-      "ticker": "SELXF",
-      "country": "Taiwan"
-    },
-    {
       "ticker": "IMOS",
       "country": "Taiwan"
     },
@@ -11837,7 +11825,7 @@
       "country": "Taiwan"
     },
     {
-      "ticker": "PERF",
+      "ticker": "PERFF",
       "country": "Taiwan"
     },
     {
@@ -11866,10 +11854,6 @@
     },
     {
       "ticker": "EVAX",
-      "country": "Denmark"
-    },
-    {
-      "ticker": "CDLR",
       "country": "Denmark"
     },
     {
