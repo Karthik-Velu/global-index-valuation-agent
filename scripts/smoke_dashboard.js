@@ -670,7 +670,7 @@ async function main() {
       await a.page.fill('#scr-ai-input', 'cheap profitable tech stocks');
       await a.page.click('#scr-ai-form button[type="submit"]');
       await a.page.waitForFunction(() => /^AI · /.test(document.querySelector('#scr-thread .scr-turn:last-child .scr-badge')?.textContent || ''));
-      assert.strictEqual(await text(a.page, '#scr-thread .scr-turn:last-child .scr-badge'), 'AI · groq/llama-3.3-70b-versatile');
+      assert.strictEqual(await text(a.page, '#scr-thread .scr-turn:last-child .scr-badge'), 'AI · groq/openai/gpt-oss-120b');
       const call = a.db.api.find(x => x.status);
       assert.ok(call && call.auth && call.status === 200, 'POST /api/screen-builder with a Bearer token');
       assert.deepStrictEqual(Object.keys(call.request).sort(), ['current', 'scope', 'sentence']);

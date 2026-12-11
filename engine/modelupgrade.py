@@ -21,6 +21,14 @@ HIGH_RATE_LIMIT_FRAC = 0.15    # rate_limit_hits / n above this -> flag
 HIGH_SUCCESS = 0.95            # promotion candidate threshold
 
 
+def _num(v):
+    """Decimal/None-safe number for JSON (None stays None)."""
+    if v is None:
+        return None
+    f = float(v)
+    return int(f) if f.is_integer() else f
+
+
 def _chain_for_role(role: str) -> list[str]:
     return {"cheap": config.MODEL_CHEAP_CHAIN, "smart": config.MODEL_SMART_CHAIN
            }.get(role, config.MODEL_AGENT_CHAIN)
@@ -37,8 +45,12 @@ def compute_proposals() -> list[dict]:
         in_chain = r["model_id"] in chain
         success = float(r.get("success_rate") or 0)
         rl_frac = (r.get("rate_limit_hits") or 0) / n
-        stats = {"n": n, "success_rate": r.get("success_rate"),
-                 "rate_limit_hits": r.get("rate_limit_hits"), "p50_latency_ms": r.get("p50_latency_ms")}
+        # Postgres numeric comes back as Decimal, which json.dumps can't write. That
+        # crashed the agent on its first-ever proposal (2026-12-07), the very run that
+        # would have flagged the retired models. Plain floats/ints only from here on.
+        stats = {"n": int(n), "success_rate": _num(r.get("success_rate")),
+                 "rate_limit_hits": _num(r.get("rate_limit_hits")),
+                 "p50_latency_ms": _num(r.get("p50_latency_ms"))}
         if in_chain and (success < LOW_SUCCESS or rl_frac > HIGH_RATE_LIMIT_FRAC):
             proposals.append({
                 "kind": "demote", "role": r["role"], "model_id": r["model_id"], "stats": stats,
@@ -62,7 +74,7 @@ def propose_upgrades(narrate: bool = True) -> dict:
             cur.execute(
                 "insert into taxonomy_changes(kind,target,change,reason,auto) "
                 "values('model_routing',%s,%s,%s,false)",
-                (p["role"], p["suggestion"], json.dumps(p["stats"])))
+                (p["role"], p["suggestion"], json.dumps(p["stats"], default=str)))
             c.commit()
         memory.capture(f"model_routing:{p['role']}", p["suggestion"], kind="model_perf",
                        origin="model-upgrade agent", confidence=0.35, testable=True,

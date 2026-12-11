@@ -159,6 +159,23 @@ def test_render_survives_failed_sections():
     assert "unavailable (HTTPError: 502)" in md and "unavailable (boom)" in md
 
 
+def test_render_warns_when_no_ai_call_succeeded():
+    base = {"pipeline": {}, "ci": {"total": 0, "failed": []}, "merged_prs": [],
+            "owner_replies": {"items": []}, "plan": {}}
+    dead = {"available": True, "proposals_by_status": {}, "proposals_decided": [],
+            "llm_7d": {"ok": 0, "failed": 9, "last_ok": "2026-11-09T17:16:42+00:00",
+                       "errors": {"billing": 4, "model_gone": 5}}}
+    md = dp.render_signals({**base, "db": dead})
+    assert "0 ok, 9 failed (`billing` 4, `model_gone` 5); last success 2026-11-09" in md, md
+    assert "no AI call succeeded this week" in md
+    fine = {**dead, "llm_7d": {"ok": 30, "failed": 2, "last_ok": "2026-12-10T08:00:00+00:00",
+                               "errors": {"rate_limit": 2}}}
+    md = dp.render_signals({**base, "db": fine})
+    assert "30 ok, 2 failed" in md and "Warning" not in md
+    md = dp.render_signals({**base, "db": {**dead, "llm_7d": {"error": "UndefinedTable: x"}}})
+    assert "AI model calls:** unavailable (UndefinedTable: x)" in md
+
+
 def test_collect_keeps_going_when_a_source_fails():
     def boom(*_):
         raise RuntimeError("API down")
