@@ -313,7 +313,30 @@ def collect_db() -> dict:
                  "decided_at": d.isoformat() if d else None} for i, k, t, s, d in cur.fetchall()]
     except Exception as e:  # noqa: BLE001
         return {"available": False, "reason": f"{type(e).__name__}: {str(e)[:160]}"}
+    out["llm_7d"] = _collect_llm_health(db)
     return out
+
+
+def _collect_llm_health(db) -> dict | None:
+    """AI model health, last 7 days. Callers fall back to deterministic text when every
+    tier fails, so the jobs stay green; this is the only place a dead model chain shows
+    up (it went unseen 9 Nov - 11 Dec 2026, see docs/JOURNAL.md). Own try: a failure
+    here must not cost the backtest and proposal signals."""
+    try:
+        with db.connect() as c, c.cursor() as cur:
+            cur.execute("select count(*) filter (where ok), count(*) filter (where not ok) "
+                        "from model_invocations where ts >= now() - interval '7 days'")
+            ok_n, fail_n = cur.fetchone()
+            cur.execute("select max(ts) from model_invocations where ok")
+            last_ok = cur.fetchone()[0]
+            cur.execute("select coalesce(error_kind, 'other'), count(*) from model_invocations "
+                        "where not ok and ts >= now() - interval '7 days' "
+                        "group by 1 order by 2 desc limit 4")
+            errors = {k: int(n) for k, n in cur.fetchall()}
+    except Exception as e:  # noqa: BLE001
+        return {"error": f"{type(e).__name__}: {str(e)[:160]}"}
+    return {"ok": int(ok_n or 0), "failed": int(fail_n or 0),
+            "last_ok": last_ok.isoformat() if last_ok else None, "errors": errors}
 
 
 def plan_meta(today: str, repo_root: str | Path = ".") -> dict:
@@ -421,6 +444,18 @@ def render_signals(sig: dict) -> str:
         by = d.get("proposals_by_status") or {}
         L.append(f"- **Console proposals:** {by.get('pending', 0)} pending, "
                  f"{len(d.get('proposals_decided') or [])} decided in the last {LOOKBACK_HOURS} h")
+        llm7 = d.get("llm_7d")
+        if _err(llm7):
+            L.append(f"- **AI model calls:** unavailable ({_err(llm7)})")
+        elif llm7:
+            errs = ", ".join(f"`{k}` {v}" for k, v in (llm7.get("errors") or {}).items())
+            line = (f"- **AI model calls, last 7 days:** {llm7['ok']} ok, {llm7['failed']} failed"
+                    + (f" ({errs})" if errs else "")
+                    + f"; last success {(llm7.get('last_ok') or 'never')[:10]}")
+            if llm7["failed"] and not llm7["ok"]:
+                line += ("\n  - **Warning:** no AI call succeeded this week, so the agents are "
+                         "running on deterministic fallbacks. Check `model_invocations`.")
+            L.append(line)
     rp = sig.get("owner_replies") or {}
     if not _err(rp):
         n = len(rp.get("items") or [])

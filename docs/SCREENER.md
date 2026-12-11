@@ -75,7 +75,7 @@ Every sentence is read in two steps:
    is tried, and after the last one the rules answer stands.
 
 The **source badge** says which answer you're looking at. Possible badges:
-`AI · groq/llama-3.3-70b-versatile`, `rules`, `rules · sign in for AI`,
+`AI · groq/openai/gpt-oss-120b`, `rules`, `rules · sign in for AI`,
 `rules · AI limited to approved accounts`, `rules · daily AI limit reached`.
 Phrases neither reader could use are listed as "not understood". Notes explain any
 substitution.

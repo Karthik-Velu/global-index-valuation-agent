@@ -44,23 +44,25 @@ MODEL_AGENT = _agent_env or MODEL_CHEAP
 # Default waterfalls (best/most-capable first). Unavailable tiers are skipped.
 # `ollamacloud:` = Ollama Cloud hosted (needs OLLAMA_API_KEY); `ollama:` = local daemon.
 _AGENT_FALLBACKS = [
-    "ollamacloud:gpt-oss:120b",                       # Ollama Cloud — big, reliable JSON
-    "ollamacloud:deepseek-v3.2",                      # cloud alt
-    "groq:llama-3.3-70b-versatile",                   # Groq free tier — fast 70B
-    "openrouter:deepseek/deepseek-chat-v3-0324:free", # OpenRouter free
+    "groq:openai/gpt-oss-120b",                       # Groq free tier — same gpt-oss-120b, fast
+    "ollamacloud:gpt-oss:120b",                       # Ollama Cloud — needs usage credits since Nov 2026 (402)
+    "openrouter:deepseek/deepseek-chat-v3-0324:free", # OpenRouter free (only if OPENROUTER_API_KEY)
     "ollama:qwen2.5",                                 # local, offline, $0
 ]
+# Retired by their providers, so dropped (2026-12-11): groq:llama-3.3-70b-versatile
+# (Groq shut it down 2026-08-16, now HTTP 404) and ollamacloud:deepseek-v3.2 (Ollama
+# retired it 2026-07-15, now HTTP 410). See docs/JOURNAL.md, 2026-12-11.
 _CHEAP_FALLBACKS = [
-    "ollamacloud:gpt-oss:20b",                        # Ollama Cloud — light/fast
-    "groq:llama-3.3-70b-versatile",
+    "groq:openai/gpt-oss-20b",                        # Groq free tier — light/fast
+    "groq:openai/gpt-oss-120b",
+    "ollamacloud:gpt-oss:20b",                        # Ollama Cloud — needs usage credits
     "openrouter:meta-llama/llama-3.3-70b-instruct:free",
     "ollama:qwen2.5",
 ]
 _SMART_FALLBACKS = [
     "anthropic:claude-opus-4-8",                      # frontier for the rare weekly synthesis
+    "groq:openai/gpt-oss-120b",
     "ollamacloud:gpt-oss:120b",
-    "ollamacloud:deepseek-v3.2",
-    "groq:llama-3.3-70b-versatile",
 ]
 # The Builder agent (engine/builder.py) writes real code, so it wants a
 # coding-specialised model — but deliberately NOT a frontier one. Owner decision

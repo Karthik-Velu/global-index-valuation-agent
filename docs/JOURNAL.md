@@ -8,6 +8,39 @@ learned, what's still open. Keep it to what a future session would want to know.
 
 ---
 
+## 2026-12-11: Every AI call had failed since 9 Nov; moved the chains to Groq gpt-oss-120b
+- **Found:** `model_invocations` shows the last successful call on 9 Nov 2026 (analyst,
+  Ollama Cloud `gpt-oss:120b`) and about 100 failures after it, all `error_kind = other`.
+  The agents have raised no proposals since 2 Nov. The real errors were in the analyst's
+  investigations in `dashboard/dashboard_data.json` (first in the 16 Nov refresh):
+  - Ollama Cloud `gpt-oss:120b` and `gpt-oss:20b`: HTTP 402, "add usage credits or
+    subscribe". Ollama moved to per-token credits on 31 Aug 2026; the free plan keeps only a
+    small monthly allowance, which this account had used up by 10 Nov.
+  - Groq `llama-3.3-70b-versatile`: HTTP 404. Groq shut it down on 16 Aug 2026 (announced
+    17 Jun). The key still authenticates. No Groq call has succeeded since 15 Aug.
+  - Ollama Cloud `deepseek-v3.2`: HTTP 410, retired 15 Jul 2026. It never succeeded here.
+  - No code change caused it: nothing but daily plan docs merged between 9 and 16 Nov.
+- **Why nobody saw it:** `_classify` had no label for 402/404/410, every caller falls back
+  to deterministic text so the jobs stayed green, the daily plan never read
+  `model_invocations`, and the Model-Upgrade agent crashed on `Decimal` stats (7 Dec) on
+  the first run where it had something to flag.
+- **Built:** agent and smart chains now start with `groq:openai/gpt-oss-120b` (the same model
+  the agents used on Ollama); cheap starts with `groq:openai/gpt-oss-20b`. Retired ids
+  dropped, here and in the screen builder and the review console. New error kinds
+  `billing` (402) and `model_gone` (404/410) with long cooldowns; "exhausted: None" now says
+  no tier was available. The daily plan signals report the week's AI calls and warn when
+  none succeeded. Model-Upgrade writes plain numbers. Tests: `tests/test_llm_routing.py`,
+  plus a render case in `tests/test_dailyplan.py`.
+- **Open:**
+  - Groq's free tier caps `gpt-oss-120b` at 8K tokens a minute; long agent prompts may hit
+    429 and fall through to Ollama (which needs credits). Watch the new daily-plan line.
+  - The review console's Edge Function only changes once it is redeployed, and needs
+    `GROQ_API_KEY` among its function secrets.
+  - Builder's `coder` chain was left alone (dispatch-only): `deepseek-v3.1`, `glm-4.6` and
+    `qwen3-coder:480b` on Ollama Cloud have not been rechecked.
+  - The `smart` role has failed slowly since October on Ollama (likely an empty completion
+    within 350 tokens); not addressed here.
+
 ## 2026-11-05: Agents v2, the needs register and canonical keys
 - **Built:** the 13 root causes from the 31 Oct queue review, in one PR. A needs register in
   `data_needs` (migration 0017), seeded insert-only with the genuine needs the review found;

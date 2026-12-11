@@ -90,10 +90,12 @@ async function logEvent(
 // the model waterfall — a small echo of engine/llm.py
 // ---------------------------------------------------------------------------
 
+// Groq first: Ollama Cloud now needs usage credits (HTTP 402 since Nov 2026), and the
+// old backups were retired (Groq llama-3.3-70b-versatile on 2026-08-16; Ollama's
+// DeepSeek v3.x). Mirrors engine/config.py's agent chain.
 const CHAT_CHAIN = [
+  { provider: "groq", model: "openai/gpt-oss-120b" },
   { provider: "ollamacloud", model: "gpt-oss:120b" },
-  { provider: "ollamacloud", model: "deepseek-v3.1" },
-  { provider: "groq", model: "llama-3.3-70b-versatile" },
 ];
 
 async function askModel(system: string, user: string): Promise<{ text: string; model: string }> {

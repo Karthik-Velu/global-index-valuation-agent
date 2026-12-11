@@ -23,7 +23,8 @@ from .config import MODEL_AGENT, MODEL_CHEAP, MODEL_SMART  # noqa: F401 (back-co
 _anthropic = None
 _AVAIL: dict[str, tuple[bool, float]] = {}   # model_id -> (ok, monotonic_expiry)
 _COOLDOWN: dict[str, float] = {}             # model_id -> monotonic_until
-_COOLDOWN_SECS = {"rate_limit": 90, "auth": 3600, "server": 20, "timeout": 20, "other": 10}
+_COOLDOWN_SECS = {"rate_limit": 90, "auth": 3600, "billing": 3600, "model_gone": 86400,
+                  "server": 20, "timeout": 20, "other": 10}
 
 
 def _parse(model_id: str) -> tuple[str, str]:
@@ -84,13 +85,24 @@ def _cooldown(model_id: str, kind: str) -> None:
 
 
 def _classify(exc: Exception) -> str:
-    """Map any provider exception to: rate_limit | auth | server | timeout | other."""
+    """Map any provider exception to:
+    rate_limit | auth | billing | model_gone | server | timeout | other.
+
+    `billing` (HTTP 402: out of credits / plan needed) and `model_gone` (HTTP 404 /
+    410: the provider retired or never had that model id) need a human to act, so
+    they get their own labels and long cooldowns. Until 2026-12-11 both fell into
+    `other`, which hid a month of every call failing (docs/JOURNAL.md, 2026-12-11).
+    """
     name = type(exc).__name__.lower()
     status = getattr(exc, "status_code", None) or getattr(getattr(exc, "response", None), "status_code", None)
     if status == 429 or "ratelimit" in name:
         return "rate_limit"
     if status in (401, 403) or "authentication" in name or "permission" in name:
         return "auth"
+    if status == 402:
+        return "billing"
+    if status in (404, 410) or "notfound" in name:
+        return "model_gone"
     if (isinstance(status, int) and 500 <= status < 600) or "internalserver" in name:
         return "server"
     if "timeout" in name or "connection" in name or "apiconnection" in name:
@@ -204,6 +216,11 @@ def call_with_model(role: str, system: str, user: str, max_tokens: int = 400,
                                 json_requested=json_mode,
                                 latency_ms=int((time.monotonic() - t0) * 1000))
             last_err = e
+    if last_err is None:
+        # Nothing was tried: every tier lacked a key or was still cooling down from an
+        # earlier failure in this process. Say so, instead of the old ": None".
+        raise RuntimeError(f"all model tiers exhausted for role={role!r}: no tier available "
+                           f"(missing key or cooling down after an earlier failure)")
     raise RuntimeError(f"all model tiers exhausted for role={role!r}: {last_err}")
 
 

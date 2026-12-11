@@ -259,12 +259,12 @@ async function main() {
   // --- the model waterfall ---------------------------------------------------------------
   const goodTech = { filter: { v: 1, scope: 'stocks', where: [{ field: 'sector', op: 'in', value: ['tech'] }, { field: 'pe', op: '<', value: 20 }], sort: { field: 'value_score', dir: 'desc' } }, ignored: [] };
   r = await run({ body: { sentence: 'tech stocks with p/e under 20', scope: 'stocks' } }, happy({ groq: modelSays(goodTech) }));
-  ok(r.res.statusCode === 200 && r.json.source === 'groq:llama-3.3-70b-versatile', 'success on tier 1 (groq)', JSON.stringify(r.json));
+  ok(r.res.statusCode === 200 && r.json.source === 'groq:openai/gpt-oss-120b', 'success on tier 1 (groq)', JSON.stringify(r.json));
   ok(r.json.filter && r.json.filter.where[0].value[0] === 'Technology', 'model enum synonym canonicalised by validate');
   ok(r.json.note === null && Array.isArray(r.json.rules.notes) && r.json.rules.filter, 'AI response still carries the rules reading');
   ok(r.names.join() === 'user,trusted,quota,groq', 'success: one model call');
   const gb = JSON.parse(r.calls[3].init.body);
-  ok(gb.model === 'llama-3.3-70b-versatile' && gb.temperature === 0 && gb.max_tokens === 700 && gb.response_format && gb.response_format.type === 'json_object', 'model request: temp 0, max_tokens 700, json_object');
+  ok(gb.model === 'openai/gpt-oss-120b' && gb.reasoning_effort === 'low' && gb.temperature === 0 && gb.max_tokens === 700 && gb.response_format && gb.response_format.type === 'json_object', 'model request: temp 0, low reasoning, max_tokens 700, json_object');
   ok(gb.messages.length === 2 && gb.messages[0].role === 'system' && gb.messages[1].content === 'tech stocks with p/e under 20', 'user message = the sentence only');
   ok(r.calls[3].init.headers.Authorization === `Bearer ${ENV.GROQ_API_KEY}` && r.calls[3].init.signal, 'provider key sent as Bearer, with an abort signal');
   ok(!gb.messages[0].content.includes(ENV.GROQ_API_KEY) && !gb.messages[0].content.includes(GOOD), 'no key/token in the prompt');
@@ -301,14 +301,14 @@ async function main() {
   // the price signal is fine when the sentence names it
   r = await run({ body: { sentence: 'growing companies trading below their average price', scope: 'stocks' } },
     happy({ groq: modelSays({ filter: { where: [{ field: 'rev_cagr', op: '>', value: 0 }, { field: 'discount_long', op: '<', value: 0 }] } }) }));
-  ok(r.json.source === 'groq:llama-3.3-70b-versatile', 'named price signal + growth field accepted');
+  ok(r.json.source === 'groq:openai/gpt-oss-120b', 'named price signal + growth field accepted');
 
   // 400 with response_format -> retried once without it, same tier
   let attempts = 0;
   r = await run({ body: { sentence: 'tech stocks with p/e under 20', scope: 'stocks' } }, happy({
     groq: init => { attempts++; return JSON.parse(init.body).response_format ? { status: 400, json: { error: 'response_format' } } : modelSays(goodTech)(); },
   }));
-  ok(r.json.source === 'groq:llama-3.3-70b-versatile' && attempts === 2, '400 on json mode -> one plain retry');
+  ok(r.json.source === 'groq:openai/gpt-oss-120b' && attempts === 2, '400 on json mode -> one plain retry');
 
   // timeouts: hung tier aborted by its signal, next tier answers; deadline stops the chain
   const hang = init => new Promise((_, rej) => init.signal.addEventListener('abort', () => rej(init.signal.reason || new Error('aborted'))));

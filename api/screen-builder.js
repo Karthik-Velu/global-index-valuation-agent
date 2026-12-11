@@ -37,11 +37,13 @@ const CONFIG = {
   maxTokens: 700,
 };
 
-// Free tiers only. Groq first on purpose: latency matters on a 24 s budget
-// (engine/config.py puts Ollama Cloud first for the batch agents). Base URLs and model
-// ids are the ones engine/llm.py and engine/config.py already use.
+// Free tiers only. Groq first on purpose: latency matters on a 24 s budget. Base URLs
+// and model ids are the ones engine/llm.py and engine/config.py already use. Groq shut
+// down llama-3.3-70b-versatile on 2026-08-16 (HTTP 404 since), so tier 1 is Groq's
+// gpt-oss-120b; low reasoning effort keeps it inside the 9 s tier budget and leaves
+// max_tokens for the JSON answer rather than the reasoning.
 const PROVIDERS = [
-  { name: 'groq', model: 'llama-3.3-70b-versatile', url: 'https://api.groq.com/openai/v1/chat/completions', env: 'GROQ_API_KEY' },
+  { name: 'groq', model: 'openai/gpt-oss-120b', url: 'https://api.groq.com/openai/v1/chat/completions', env: 'GROQ_API_KEY', extra: { reasoning_effort: 'low' } },
   { name: 'ollamacloud', model: 'gpt-oss:120b', url: 'https://ollama.com/v1/chat/completions', env: 'OLLAMA_API_KEY' },
   { name: 'openrouter', model: 'meta-llama/llama-3.3-70b-instruct:free', url: 'https://openrouter.ai/api/v1/chat/completions', env: 'OPENROUTER_API_KEY' },
 ];
@@ -320,6 +322,7 @@ async function askTier(p, key, system, sentence, timeoutMs, jsonMode) {
     temperature: 0,
     max_tokens: CONFIG.maxTokens,
     stream: false,
+    ...(p.extra || {}),
   };
   if (jsonMode) body.response_format = { type: 'json_object' };
   const r = await fetch(p.url, {
