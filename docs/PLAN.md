@@ -16,6 +16,41 @@ Newest first. The daily plan loop adds one entry a day: what changed, what the s
 say, and the one step proposed. Discussion happens in the pinned standup, issue [#58](https://github.com/Karthik-Velu/global-index-valuation-agent/issues/58);
 replies there feed back into this file.
 
+### 2026-12-11 (Fri)
+- **Verified:** the Fri 11 Dec scheduled pipeline ([run 48889312510](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/48889312510),
+  incremental) finished green in 14 min. The Tier B save and the readability gate both
+  succeeded, no steps failed. Tagging: 106 securities, 0 unknown, 0 fetch errors, in 98 s.
+  Ingest: 63 candidates, 53 securities, 808 Tier B metrics written.
+- **Owner replies:** none since the last standup (21:44 UTC on 10 Dec), so nothing to fold in.
+- **Signals:** data quality 71/100, 1,838 open issues (unchanged); every check is unchanged
+  from 10 Dec (`shares_multiclass_unsummed` 1,333, `missing_revenue` 307, `timeseries_jump` 110,
+  `stale_filings` 53, `negative_value` 18, `missing_net_income` 13, `no_fundamentals` 4).
+  Recalibration: `forward_only`, no recommendation. Latest backtest is still id 4 (25 Jul).
+  No failed CI runs in the last 30 hours (8 runs; the current Daily plan run was still in
+  progress when the signals were gathered).
+- **New signal, AI calls:** the new 7-day LLM check shows 0 ok and 22 failed, all logged as
+  `other`, with the last success on 9 Nov. This is the failure that
+  [#117](https://github.com/Karthik-Velu/global-index-valuation-agent/pull/117) diagnosed and
+  addressed (Ollama Cloud 402, retired Groq and Ollama model ids). The agents have therefore
+  been on deterministic fallbacks for about a month while jobs stayed green. The 7-day window
+  still holds pre-fix calls, so whether Groq gpt-oss-120b now works is **unverified** until
+  the next agent run shows an ok call.
+- **Merged since the last entry:** [#117](https://github.com/Karthik-Velu/global-index-valuation-agent/pull/117)
+  (AI calls moved to Groq gpt-oss-120b, provider failures labelled, `billing` and `model_gone`
+  error kinds) and [#116](https://github.com/Karthik-Velu/global-index-valuation-agent/pull/116)
+  (the 10 Dec plan update).
+- **Console proposals:** 152 declined, 7 parked, 3 actioned, 2 queued for build, 2 pending.
+  None decided in the last 30 hours.
+- **Plan changes:** none ticked; #117 is a fix awaiting a successful live call, so no item is
+  ticked on it. The ⬜ follow-up under P0.0 (read the 11 Nov `workflow_run` failure log) is
+  still open, with no repeat failure since.
+- **Proposed today:** P0.0 watchdog plus the Node 24 action upgrades, forty-second day running
+  (see the standup).
+- **Waiting on owner:** same as 10 Dec: the outcome or review of the B1 build; the restore
+  drill and final confirmation before the first half of D04 runs; the 14 Oct owner actions
+  (a) to (g) in STATUS.md; the full Phase 0 list; D14a. New: confirm `GROQ_API_KEY` is set
+  in the repo secrets and the Vercel and Supabase environments, since the new chains depend on it.
+
 ### 2026-12-10 (Thu)
 - **Verified:** the Thu 10 Dec scheduled pipeline ([run 48651440617](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/48651440617),
   incremental) finished green in 17 min. The Tier B save and the readability gate both
