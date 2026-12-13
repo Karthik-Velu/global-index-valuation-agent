@@ -16,6 +16,33 @@ Newest first. The daily plan loop adds one entry a day: what changed, what the s
 say, and the one step proposed. Discussion happens in the pinned standup, issue [#58](https://github.com/Karthik-Velu/global-index-valuation-agent/issues/58);
 replies there feed back into this file.
 
+### 2026-12-13 (Sun)
+- **Verified:** the Sun 13 Dec scheduled pipeline ([run 49148191650](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/49148191650),
+  incremental) finished green in 18 min. The Tier B save and the readability gate both
+  succeeded, no steps failed. Tagging: 106 securities, 1 unknown, 0 fetch errors, in 117 s.
+  Ingest: 67 candidates, 57 securities, 0 Tier B metrics written (a quiet day for new filings).
+- **Owner replies:** none since the last standup (21:22 UTC on 12 Dec), so nothing to fold in.
+- **Signals:** data quality 71/100, 1,839 open issues (up one from 1,838). The only moved
+  check is `stale_filings`, 53 to 54; the rest are unchanged (`shares_multiclass_unsummed`
+  1,333, `missing_revenue` 307, `timeseries_jump` 110, `negative_value` 18,
+  `missing_net_income` 13, `no_fundamentals` 4). Recalibration: `forward_only`, no
+  recommendation. Latest backtest is still id 4 (25 Jul). No failed CI runs in the last 30
+  hours (6 runs; the current Daily plan run was still in progress when the signals were gathered).
+- **AI calls:** the 7-day LLM check still shows 0 ok and 22 failed (all `other`), last
+  success 9 Nov, unchanged since 11 Dec. Whether Groq gpt-oss-120b works after
+  [#117](https://github.com/Karthik-Velu/global-index-valuation-agent/pull/117) is still **unverified**.
+- **Merged since the last entry:** [#119](https://github.com/Karthik-Velu/global-index-valuation-agent/pull/119)
+  (the 12 Dec plan update) only.
+- **Console proposals:** 152 declined, 7 parked, 3 actioned, 2 queued for build, 2 pending.
+  None decided in the last 30 hours.
+- **Plan changes:** none ticked; no new evidence.
+- **Proposed today:** P0.0 watchdog plus the Node 24 action upgrades, forty-fourth day running
+  (see the standup).
+- **Waiting on owner:** same as 12 Dec: the outcome or review of the B1 build; the restore
+  drill and final confirmation before the first half of D04 runs; the 14 Oct owner actions
+  (a) to (g) in STATUS.md; the full Phase 0 list; D14a; confirm `GROQ_API_KEY` is set in the
+  repo secrets and the Vercel and Supabase environments.
+
 ### 2026-12-12 (Sat)
 - **Verified:** the Sat 12 Dec scheduled pipeline ([run 49026230066](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/49026230066),
   incremental) finished green in 16 min. The Tier B save and the readability gate both
