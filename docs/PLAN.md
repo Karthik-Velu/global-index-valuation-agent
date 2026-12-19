@@ -16,6 +16,41 @@ Newest first. The daily plan loop adds one entry a day: what changed, what the s
 say, and the one step proposed. Discussion happens in the pinned standup, issue [#58](https://github.com/Karthik-Velu/global-index-valuation-agent/issues/58);
 replies there feed back into this file.
 
+### 2026-12-19 (Sat)
+- **Verified:** the Sat 19 Dec scheduled pipeline ([run 50479633478](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/50479633478),
+  incremental) finished green in 18 min. The Tier B save and the readability gate both
+  succeeded, no steps failed. Tagging: 106 securities, 1 unknown, 0 fetch errors, in 118 s.
+  Ingest: 41 candidates, 30 securities, 288 Tier B metrics written.
+- **Owner replies:** none since the last standup (11:56 UTC on 18 Dec), so nothing to fold in.
+- **Signals:** data quality 71/100, 1,838 open issues (unchanged). Checks:
+  `shares_multiclass_unsummed` 1,333, `missing_revenue` 307, `timeseries_jump` 110,
+  `stale_filings` 53, `negative_value` 18, `missing_net_income` 13, `no_fundamentals` 4.
+  Recalibration: `forward_only`, no recommendation. Latest backtest is still id 4 (25 Jul).
+- **CI:** the one failure in the window is the 18 Dec `workflow_run` Daily plan fallback
+  ([50290239168](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/50290239168)),
+  already noted on 18 Dec; its cause is still unconfirmed because the signals carry no logs.
+  The scheduled Daily plan run at 23:44 UTC on 18 Dec
+  ([50412623530](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/50412623530))
+  **succeeded**, and its PR merged. The `go` workflow run that followed was skipped (no
+  owner reply to act on).
+- **AI calls:** 46 ok and 5 failed in 7 days (3 `other`, 2 `billing`), last success
+  16 Dec 16:41 UTC, unchanged. The signals do not say which provider answered, so
+  [#117](https://github.com/Karthik-Velu/global-index-valuation-agent/pull/117) stays unticked.
+- **Merged since the last entry:** [#124](https://github.com/Karthik-Velu/global-index-valuation-agent/pull/124)
+  (the 18 Dec daily plan update, docs only).
+- **Console proposals:** 152 declined, 7 parked, 3 actioned, 2 queued for build, 2 expired,
+  9 pending (unchanged). None decided in the last 30 hours.
+- **Plan changes:** none ticked; no new evidence for a tick. Daily plan failures went from
+  two in two days to one failure followed by a green scheduled run, so the pattern is
+  intermittent rather than constant. Still unexplained.
+- **Proposed today:** P0.0 watchdog plus the Node 24 action upgrades (see the standup),
+  carried over from 18 Dec as nothing was approved.
+- **Waiting on owner:** same as 18 Dec: the outcome or review of the B1 build; the restore
+  drill and final confirmation before the first half of D04 runs; the 14 Oct owner actions
+  (a) to (g) in STATUS.md; the full Phase 0 list; D14a; the 9 pending console proposals;
+  confirm `GROQ_API_KEY` is set in the repo secrets and the Vercel and Supabase environments
+  (and check what the 2 `billing` errors refer to).
+
 ### 2026-12-18 (Fri)
 - **Verified:** the Fri 18 Dec scheduled pipeline ([run 50287594582](https://github.com/Karthik-Velu/global-index-valuation-agent/actions/runs/50287594582),
   incremental) finished green in 17 min. The Tier B save and the readability gate both
